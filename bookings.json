@@ -1,0 +1,24 @@
+[
+  {
+    "reference": "H6GRIZHI",
+    "guest_name": "aaa",
+    "guest_email": "aaaa@gmail.com",
+    "room_type": "Standard",
+    "checkin": "2026-04-08",
+    "checkout": "2026-04-24",
+    "nights": 16,
+    "price": 120,
+    "total": 1920
+  },
+  {
+    "reference": "HICQKW1K",
+    "guest_name": "aaa",
+    "guest_email": "mongkorn5340@gmail.com",
+    "room_type": "Deluxe",
+    "checkin": "2026-04-16",
+    "checkout": "2026-04-23",
+    "nights": 7,
+    "price": 180,
+    "total": 1260
+  }
+]
